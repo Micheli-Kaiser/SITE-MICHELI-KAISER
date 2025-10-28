@@ -1,0 +1,149 @@
+/* style.css */
+
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-align: center;
+    background-color: #ffe6f0; /* rosa claro */
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ffb6c1; /* rosa mais forte */
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #fff;
+}
+
+/* Seção Sobre Mim */
+#sobre {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+#sobre h2 {
+    margin-bottom: 15px;
+    color: #ff69b4; /* rosa vibrante para títulos */
+}
+
+#sobre p {
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Botão GitHub */
+.github-btn {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    background-color: #24292e; /* cor GitHub */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.github-btn:hover {
+    background-color: #444c56;
+}
+
+/* Botões adicionais (exemplo: comprar, catálogo, contato) */
+.botao {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #ffb6c1; /* rosa botão */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.botao:hover {
+    background-color: #ff99aa;
+}
+
+/* Formulário (caso use em JS) */
+form {
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background-color: #ffb6c1;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #ff99aa;
+}
+
+/* Seção Contatos Informativo */
+#contatos {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#contatos h2 {
+    color: #ff69b4;
+    margin-bottom: 15px;
+}
+
+.contato-info {
+    background-color: #ffe6f0; /* rosa claro */
+    border: 2px solid #ffb6c1; /* rosa mais forte */
+    padding: 15px;
+    border-radius: 5px;
+    display: inline-block;
+    max-width: 400px;
+    margin: 0 auto;
+    color: #333;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.contato-info a {
+    color: #24292e; /* cor do link */
+    text-decoration: none;
+}
+
+.contato-info a:hover {
+    text-decoration: underline;
+}
